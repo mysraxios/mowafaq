@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#28231f"/>
+  <path d="M9 18c10-9 17 8 27 0s13-8 19-3M7 26c11-9 18 8 29 0s13-8 19-3M6 34c11-9 18 8 29 0s13-8 19-3" fill="none" stroke="#bd805c" stroke-width="1.5" opacity=".75"/>
+  <text x="32" y="49" fill="#f2e9dc" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">MZA</text>
+</svg>

@@ -1,34 +1,5 @@
-# Dependencies
 node_modules/
-
-# Build
 dist/
-build/
-
-# Environment variables
-.env
-.env.*
-!.env.example
-
-# Logs
-logs/
-*.log
-npm-debug.log*
-
-# Editor
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Cache
-.cache/
 .vite/
-coverage/
-
-# Temporary files
-*.tmp
-*.temp
+.DS_Store
+.env*

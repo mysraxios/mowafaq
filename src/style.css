@@ -563,17 +563,17 @@ button {
 }
 
 .gallery-frame {
-  aspect-ratio: 4 / 5;
   break-inside: avoid;
   margin-block-end: var(--space-md);
   background: var(--color-paper-3);
 }
 
 .gallery-frame img {
-  height: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
 }
 
-.gallery-wide {
+.gallery-wide img {
   aspect-ratio: 16 / 10;
 }
 
@@ -784,8 +784,7 @@ button {
   .hero {
     min-height: calc(100svh - 72px);
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-xl);
+    gap: var(--space-xl);
   }
 
   .hero h1 {
@@ -832,8 +831,7 @@ button {
   .service-layout,
   .contact-layout {
     grid-template-columns: minmax(0, 1fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-xl);
+    gap: var(--space-xl);
   }
 
   .about-layout h2,
@@ -853,21 +851,18 @@ button {
 
   .expertise-row {
     grid-template-columns: minmax(0, 1fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-sm);
+    gap: var(--space-sm);
   }
 
   .field-heading {
     grid-template-columns: minmax(0, 1fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-md);
+    gap: var(--space-md);
     margin-block-end: var(--space-xl);
   }
 
   .landscape-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-sm);
+    gap: var(--space-sm);
   }
 
   .landscape-frame {
@@ -904,8 +899,7 @@ button {
 
   .header-inner {
     grid-template-columns: auto minmax(0, 1fr);
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-sm);
+    gap: var(--space-sm);
   }
 
   .wordmark {
@@ -927,8 +921,7 @@ button {
   }
 
   .hero {
-    column-gap: var(--gap-columns);
-    row-gap: var(--space-xl);
+    gap: var(--space-xl);
     padding-block-start: var(--space-xl);
   }
 
@@ -1000,4 +993,94 @@ button {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Portfolio-specific finish: restrained geological linework and image treatment. */
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset-block: 7% 12%;
+  inset-inline-start: -8%;
+  width: min(42vw, 520px);
+  content: "";
+  pointer-events: none;
+  opacity: 0.34;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360'%3E%3Cg fill='none' stroke='%239b7559' stroke-opacity='.42' stroke-width='1'%3E%3Cpath d='M-30 62C35 4 92 18 132 58s83 52 130 22 72-29 120-3'/%3E%3Cpath d='M-35 82C30 24 87 38 127 78s83 52 130 22 72-29 120-3'/%3E%3Cpath d='M-40 102C25 44 82 58 122 98s83 52 130 22 72-29 120-3'/%3E%3Cpath d='M-30 236c62-49 117-45 157-5s83 48 130 18 72-25 120 0'/%3E%3Cpath d='M-35 256c62-49 117-45 157-5s83 48 130 18 72-25 120 0'/%3E%3Cpath d='M-40 276c62-49 117-45 157-5s83 48 130 18 72-25 120 0'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 360px 360px;
+  mask-image: linear-gradient(90deg, #000 0%, transparent 92%);
+}
+
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-block-end: var(--space-lg);
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+}
+
+.hero-kicker::before {
+  width: 30px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.is-arabic .hero-kicker {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+}
+
+.photo-frame img {
+  transition: transform 700ms var(--ease-out), filter 350ms var(--ease-out);
+}
+
+.photo-frame:hover img {
+  transform: scale(1.025);
+}
+
+.site-nav a:focus-visible,
+.control-button:focus-visible,
+.button:focus-visible,
+.header-cv:focus-visible,
+.footer-top:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .hero::before {
+    inset-block: 0 40%;
+    inset-inline-start: -18%;
+    width: 80vw;
+    opacity: 0.2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-frame img {
+    transition: none;
+  }
+}
+
+/* The photo slots are absolutely filled by the shared image-slot primitive. */
+.gallery-frame {
+  aspect-ratio: 4 / 5;
+}
+
+.gallery-frame.gallery-wide {
+  aspect-ratio: 16 / 10;
+}
+
+.gallery-frame img {
+  height: 100%;
 }

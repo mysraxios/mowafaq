@@ -1,21 +1,53 @@
-# Mowafaq Zain Al-Abideen portfolio
+# Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik — Portfolio
+
+A bilingual (English/Arabic) React + Vite portfolio for a geologist and field operations professional based in Omdurman, Sudan.
+
+## Included
+
+- Responsive editorial layout with geological-inspired sandstone, basalt, and copper styling.
+- English (LTR) and Arabic (RTL) content, with language preference persisted in `localStorage`.
+- Light and dark themes, with theme preference persisted in `localStorage`.
+- Supplied personal and landscape photographs, optimized as local WebP assets.
+- Supplied English CV at `public/Mowafaq_Zain_Master_CV.pdf`.
+- Contact links using `mailto:` and `tel:`.
+- SEO and Open Graph metadata, keyboard-accessible controls, and reduced-motion support.
+- Vercel rewrite configuration.
+
+## Requirements
+
+- Node.js 20 or newer (Node.js 22 recommended)
+- npm
 
 ## Local development
 
-```sh
+```bash
 npm install
 npm run dev
 ```
 
+Vite prints the local development URL in the terminal.
+
 ## Production build
 
-```sh
+```bash
 npm run build
 npm run preview
 ```
 
-Vite writes the deployable site to `dist/`. The CV is served from `public/`; the supplied photographs are bundled from `assest/`.
+The production output is generated in `dist/`.
 
 ## Deploy to Vercel
 
-Import the project in Vercel or run `npx vercel --prod` from the project directory. The Vercel configuration uses `npm install`, `npm run build`, and `dist` as the output directory. This is a single-page site with in-page navigation, so no additional route rewrites are needed.
+1. Push this project folder to a Git repository.
+2. Import the repository in Vercel.
+3. Select **Vite** as the framework preset (or allow Vercel to detect it).
+4. Set the root directory to this project folder if it is inside a larger repository.
+5. Use `npm install` as the install command and `npm run build` as the build command.
+6. Set the output directory to `dist`.
+7. Deploy.
+
+`vercel.json` provides a fallback rewrite to `index.html` for client-side navigation.
+
+## Content accuracy notes
+
+The portfolio only uses the supplied biographical facts. The landscape photographs are presented as visual field/nature imagery; their specific locations are not asserted. No expedition dates, findings, project names, or unprovided responsibilities are claimed.
