@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eee4d2" />
+    <meta
+      name="description"
+      content="Geologist Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik, with field exposure in geological exploration, surveys, sampling, and humanitarian volunteering in Sudan."
+    />
+    <meta property="og:type" content="profile" />
+    <meta
+      property="og:title"
+      content="Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik | Geologist"
+    />
+    <meta
+      property="og:description"
+      content="Geological field exposure, practical skills, and humanitarian volunteering in Omdurman, Sudan."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_SA" />
+    <meta name="twitter:card" content="summary" />
+    <title>Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik | Geologist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-DEcJVEpA.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CH_SGa5e.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.hallmarkSlots = (mapping) => {
+        for (const [name, source] of Object.entries(mapping)) {
+          const slot = document.querySelector(`[data-slot="${name}"]`);
+          if (!slot) continue;
+          const image = new Image();
+          image.src = typeof source === 'string' ? source : source.src;
+          image.alt = (typeof source === 'object' && source.alt) || slot.dataset.alt || '';
+          slot.querySelectorAll(':scope > img').forEach((current) => current.remove());
+          slot.prepend(image);
+        }
+      };
+    </script>
+  </body>
+</html>
