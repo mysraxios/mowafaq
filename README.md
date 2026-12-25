@@ -77,3 +77,11 @@ Run the production build with:
 ```bash
 npm run build
 ```
+
+
+## Final image integration
+
+- Replaced temporary certificate artwork with the supplied cleaned certificate/training scans.
+- Assigned the supplied portrait, Red Crescent, and Sabaloka images to their matching portfolio sections.
+- Added automatic image sliders to the hero, about, expertise, education, field exposure, volunteering, certificates, and personal gallery sections. Sliders pause while hovered or focused and respect reduced-motion preferences.
+- Corrected the full name to **موفق زين العابدين عبدالرحمن الملك** / **Mowafaq Zain Al-Abideen Abdulrahman Al-Malik** throughout the visible portfolio and static SEO metadata.

@@ -13,22 +13,15 @@ import {
   FileSpreadsheet,
   QrCode,
 } from 'lucide-react';
-import heroPortrait from './assets/photo-1-59-18-PM-1.webp';
-import portraitRed from './assets/photo-1-59-18-PM-2.webp';
-import portraitCutout from './assets/photo-1-59-18-PM.webp';
-import portraitFriends from './assets/photo-1-59-19-PM-1.webp';
-import portraitIndoor from './assets/photo-1-59-19-PM.webp';
-import landscapeSunset from './assets/photo-1-59-20-PM-1.webp';
-import landscapeEvening from './assets/photo-1-59-20-PM.webp';
 import volunteerCsv from './data/volunteer-experience.csv?raw';
 import './style.css';
 
 const content = {
   en: {
     nav: ['Home', 'About', 'Expertise', 'Education', 'Field exposure', 'Volunteering', 'Certifications', 'Contact'],
-    fullName: 'Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik',
+    fullName: 'Mowafaq Zain Al-Abideen Abdulrahman Al-Malik',
     role: 'GEOLOGIST  /  FIELD OPERATIONS PROFESSIONAL',
-    metaDescription: 'Mowafaq Zain Al-Abideen Abd Al-Rahman Al-Malik — Geologist and field operations professional based in Omdurman, Sudan. Geological field exposure, practical skills, and humanitarian volunteering.',
+    metaDescription: 'Mowafaq Zain Al-Abideen Abdulrahman Al-Malik — Geologist and field operations professional based in Omdurman, Sudan. Geological field exposure, practical skills, and humanitarian volunteering.',
     headline: 'Geologist focused on field operations, geological exploration, and practical analysis.',
     introduction: 'Geology graduate with field exposure in geological exploration, surveys, and sampling, complemented by humanitarian volunteering and field safety training.',
     location: 'Omdurman, Sudan',
@@ -59,7 +52,7 @@ const content = {
     courses: ['Training of Trainers (TOT)', 'Field Evacuation Course', 'First Aid and Home Nursing'],
     courseProvider: 'All listed training: Sudanese Red Crescent Society.',
     galleryTitle: 'Personal photographs.',
-    galleryCaption: 'A few portraits and everyday moments.',
+    galleryCaption: 'Personal portraits and selected moments.',
     contactTitle: 'Start a professional conversation.',
     contactCopy: 'For professional enquiries, contact Mowafaq by email or phone.',
     emailLabel: 'Email',
@@ -78,7 +71,7 @@ const content = {
     footerLine: 'Geology, field operations, and community service.',
     backToTop: 'Back to top',
     certificationsTitle: 'Certificates and training records.',
-    certificatesNote: 'Four image slots are reserved for authentic certificates. Placeholder artwork is not evidence of a qualification.',
+    certificatesNote: 'Selected certificate and academic-record scans are shown after image cleanup. No details are inferred when they are not clearly visible.',
     certificatePlaceholder: 'Certificate image placeholder',
     csvTitle: 'Volunteer activity record.',
     csvCopy: 'Preview the actual CSV record in the page, or download the same source file.',
@@ -92,6 +85,8 @@ const content = {
     issuerNotProvided: 'Issuer details not provided',
     dateNotProvided: 'Date not provided',
     heroAlt: 'Mowafaq standing outdoors beside a tree in traditional white clothing.',
+    sabalokaAlt: 'Field photographs from the Sabaloka area.',
+    redCrescentAlt: 'Sudanese Red Crescent activities and training documents.',
     redPortraitAlt: 'Mowafaq seated outdoors beneath a palm-thatched shelter.',
     cutoutPortraitAlt: 'Portrait of Mowafaq in a light shirt.',
     friendsPortraitAlt: 'Mowafaq with another person outdoors.',
@@ -101,9 +96,9 @@ const content = {
   },
   ar: {
     nav: ['الرئيسية', 'نبذة عنه', 'المهارات', 'التعليم', 'الخبرة الميدانية', 'التطوع', 'الشهادات', 'تواصل'],
-    fullName: 'موافق زين العابدين عبد الرحمن المالك',
+    fullName: 'موفق زين العابدين عبدالرحمن الملك',
     role: 'جيولوجي  /  متخصص في العمليات الميدانية',
-    metaDescription: 'موافق زين العابدين عبد الرحمن المالك، جيولوجي ومتخصص في العمليات الميدانية من أم درمان، السودان. خبرة ميدانية جيولوجية ومهارات عملية وتطوع إنساني.',
+    metaDescription: 'موفق زين العابدين عبدالرحمن الملك، جيولوجي ومتخصص في العمليات الميدانية من أم درمان، السودان. خبرة ميدانية جيولوجية ومهارات عملية وتطوع إنساني.',
     headline: 'جيولوجي يركز على العمليات الميدانية والاستكشاف الجيولوجي والتحليل العملي.',
     introduction: 'خريج جيولوجيا لديه خبرة ميدانية في الاستكشاف الجيولوجي والمسح وأخذ العينات، إلى جانب التطوع الإنساني والتدريب على السلامة الميدانية.',
     location: 'أم درمان، السودان',
@@ -134,7 +129,7 @@ const content = {
     courses: ['تدريب المدربين (TOT)', 'دورة الإخلاء الميداني', 'الإسعافات الأولية والتمريض المنزلي'],
     courseProvider: 'جميع الدورات المذكورة: جمعية الهلال الأحمر السوداني.',
     galleryTitle: 'صور شخصية.',
-    galleryCaption: 'بعض الصور الشخصية واللحظات اليومية.',
+    galleryCaption: 'صور شخصية ولحظات مختارة.',
     contactTitle: 'للتواصل المهني.',
     contactCopy: 'للاستفسارات المهنية، يمكن التواصل مع موفق عبر البريد الإلكتروني أو الهاتف.',
     emailLabel: 'البريد الإلكتروني',
@@ -153,7 +148,7 @@ const content = {
     footerLine: 'الجيولوجيا والعمليات الميدانية وخدمة المجتمع.',
     backToTop: 'العودة إلى الأعلى',
     certificationsTitle: 'الشهادات وسجلات التدريب.',
-    certificatesNote: 'تم تخصيص أربعة مواضع لصور الشهادات الأصلية. الصور المؤقتة ليست دليلاً على مؤهل.',
+    certificatesNote: 'تُعرض صور الشهادات والسجلات الأكاديمية المتاحة بعد تنظيفها، دون إضافة بيانات غير ظاهرة بوضوح في الوثائق.',
     certificatePlaceholder: 'موضع مؤقت لصورة الشهادة',
     csvTitle: 'سجل النشاط التطوعي.',
     csvCopy: 'استعرض سجل CSV الفعلي داخل الصفحة أو نزّل الملف نفسه.',
@@ -166,22 +161,74 @@ const content = {
     downloadQr: 'تنزيل QR بصيغة PNG',
     issuerNotProvided: 'الجهة المصدرة غير مذكورة',
     dateNotProvided: 'التاريخ غير مذكور',
-    heroAlt: 'موافق واقف في الخارج بجانب شجرة ويرتدي الزي السوداني الأبيض.',
-    redPortraitAlt: 'موافق جالس في الخارج تحت مظلة من القش.',
-    cutoutPortraitAlt: 'صورة شخصية لموافق بقميص فاتح.',
-    friendsPortraitAlt: 'موافق مع شخص آخر في الخارج.',
-    indoorPortraitAlt: 'موافق واقف في الداخل.',
+    heroAlt: 'موفق واقف في الخارج بجانب شجرة ويرتدي الزي السوداني الأبيض.',
+    sabalokaAlt: 'صور ميدانية من منطقة سبلوقة.',
+    redCrescentAlt: 'أنشطة ووثائق تدريب جمعية الهلال الأحمر السوداني.',
+    redPortraitAlt: 'موفق جالس في الخارج تحت مظلة من القش.',
+    cutoutPortraitAlt: 'صورة شخصية لموفق بقميص فاتح.',
+    friendsPortraitAlt: 'موفق مع شخص آخر في الخارج.',
+    indoorPortraitAlt: 'موفق واقف في الداخل.',
     sunsetAlt: 'غروب الشمس فوق تلال خضراء متدرجة.',
     eveningAlt: 'سماء المساء فوق مدينة بعيدة وتلال مظلمة.'
   }
 };
 
-const photoGallery = [
-  { src: portraitRed, width: 1199, height: 1600, alt: 'redPortraitAlt', className: 'gallery-portrait' },
-  { src: portraitFriends, width: 1600, height: 896, alt: 'friendsPortraitAlt', className: 'gallery-wide' },
-  { src: portraitIndoor, width: 477, height: 718, alt: 'indoorPortraitAlt', className: 'gallery-portrait' },
-  { src: portraitCutout, width: 863, height: 1152, alt: 'cutoutPortraitAlt', className: 'gallery-cutout' }
+const portfolioImages = {
+  main: '/images/portfolio/portrait-main.webp',
+  secondary: '/images/portfolio/portrait-secondary.webp',
+  friends: '/images/portfolio/friends.webp',
+  redCover: '/images/portfolio/red-crescent-cover.webp',
+  redField: '/images/portfolio/red-crescent-field.webp',
+  sabalokaCover: '/images/portfolio/sabaloka-cover.webp',
+  sabaloka1: '/images/portfolio/sabaloka-1.webp',
+  sabaloka2: '/images/portfolio/sabaloka-2.webp',
+  sabaloka3: '/images/portfolio/sabaloka-3.webp',
+  sabaloka4: '/images/portfolio/sabaloka-4.webp'
+};
+
+const certificateImages = [
+  { src: '/images/certificates/01-red-crescent-EAT.jpg', alt: 'Red Crescent EAT certificate' },
+  { src: '/images/certificates/02-red-crescent-first-aid.jpg', alt: 'Red Crescent first aid certificate' },
+  { src: '/images/certificates/03-university-record-page-1.jpg', alt: 'University academic record page one' },
+  { src: '/images/certificates/04-university-transcript-page-1.jpg', alt: 'University transcript page one' },
+  { src: '/images/certificates/05-university-transcript-page-2.jpg', alt: 'University transcript page two' },
+  { src: '/images/certificates/06-university-degree-certificate.jpg', alt: 'University degree certificate' },
+  { src: '/images/certificates/07-university-record-page-2.jpg', alt: 'University academic record page two' },
+  { src: '/images/certificates/08-secondary-school-certificate.jpg', alt: 'Secondary school certificate' }
 ];
+
+const photoGallery = [
+  { src: portfolioImages.main, alt: 'Main personal portrait' },
+  { src: portfolioImages.secondary, alt: 'Secondary personal portrait' },
+  { src: portfolioImages.friends, alt: 'Personal photograph with a friend' },
+  { src: portfolioImages.redField, alt: 'Red Crescent field photograph' }
+];
+
+function AutoSlider({ slides, label, interval = 4200, className = '' }) {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  useEffect(() => {
+    if (paused || slides.length < 2 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    const timer = window.setInterval(() => setActiveIndex((current) => (current + 1) % slides.length), interval);
+    return () => window.clearInterval(timer);
+  }, [paused, slides.length, interval]);
+  const activeSlide = slides[activeIndex];
+  return (
+    <div className={`auto-slider ${className}`} role="region" aria-label={label} aria-roledescription="carousel"
+      onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setPaused(false); }}>
+      <div className="auto-slider-stage">
+        <img key={activeSlide.src} src={activeSlide.src} alt={activeSlide.alt} loading="lazy" decoding="async" />
+        {activeSlide.caption && <p className="auto-slider-caption">{activeSlide.caption}</p>}
+      </div>
+      {slides.length > 1 && <div className="auto-slider-dots" aria-label="Slide navigation">
+        {slides.map((slide, index) => <button key={slide.src} type="button" className={index === activeIndex ? 'is-active' : ''}
+          aria-label={`Show slide ${index + 1} of ${slides.length}`} aria-current={index === activeIndex ? 'true' : undefined}
+          onClick={() => setActiveIndex(index)} />)}
+      </div>}
+    </div>
+  );
+}
 
 function parseCsv(source) {
   const rows = []; let row = []; let cell = ''; let quoted = false;
@@ -334,22 +381,20 @@ function App() {
               <span>{t.location}</span>
             </p>
           </div>
-          <figure className="hero-photo photo-frame" data-slot="hero" data-alt={t.heroAlt} aria-label={t.heroAlt}>
-            <img
-              src={heroPortrait}
-              width="1196"
-              height="1600"
-              alt={t.heroAlt}
-              fetchPriority="high"
-              decoding="async"
-            />
-            <figcaption data-keep>{t.location}</figcaption>
-          </figure>
+          <div className="hero-photo photo-frame" data-slot="hero">
+            <AutoSlider className="hero-slider" label={t.heroAlt} interval={4800} slides={[
+              { src: portfolioImages.main, alt: t.heroAlt, caption: t.location },
+              { src: portfolioImages.secondary, alt: t.cutoutPortraitAlt, caption: t.location }
+            ]} />
+          </div>
         </section>
 
         <section className="about-section section-rule" id="about">
           <div className="container about-layout">
-            <img className="section-image" src={portraitCutout} alt={t.cutoutPortraitAlt} loading="lazy" />
+            <AutoSlider className="section-slider" label={t.aboutTitle} slides={[
+              { src: portfolioImages.secondary, alt: t.cutoutPortraitAlt },
+              { src: portfolioImages.friends, alt: t.friendsPortraitAlt }
+            ]} />
             <div><h2>{t.aboutTitle}</h2><p>{t.aboutCopy}</p></div>
           </div>
         </section>
@@ -357,10 +402,15 @@ function App() {
         <section className="expertise-section" id="expertise">
           <div className="container">
             <h2>{t.expertiseTitle}</h2>
+            <AutoSlider className="wide-section-slider" label={t.expertiseTitle} slides={[
+              { src: portfolioImages.sabaloka1, alt: t.sabalokaAlt },
+              { src: portfolioImages.sabaloka2, alt: t.sabalokaAlt },
+              { src: portfolioImages.sabaloka3, alt: t.sabalokaAlt }
+            ]} />
             <div className="expertise-list">
               {t.skills.map((skill) => (
                 <article className="expertise-row" key={skill.title}>
-                  <img src={[landscapeSunset, landscapeEvening, heroPortrait, portraitRed][t.skills.indexOf(skill)]} alt="" loading="lazy" />
+                  <div className="expertise-row-marker" aria-hidden="true">0{t.skills.indexOf(skill) + 1}</div>
                   <div><h3>{skill.title}</h3>
                   <ul>{skill.items.map((item) => <li key={item}>{item}</li>)}</ul></div>
                 </article>
@@ -371,7 +421,11 @@ function App() {
 
         <section className="education-section section-rule" id="education">
           <div className="container education-layout">
-            <img className="section-image education-image" src={landscapeSunset} alt={t.sunsetAlt} loading="lazy" />
+            <AutoSlider className="section-slider education-slider" label={t.educationTitle} slides={[
+              { src: '/images/certificates/08-secondary-school-certificate.jpg', alt: isArabic ? 'شهادة المرحلة الثانوية' : 'Secondary school certificate' },
+              { src: '/images/certificates/06-university-degree-certificate.jpg', alt: isArabic ? 'شهادة التخرج الجامعية' : 'University degree certificate' },
+              { src: '/images/certificates/04-university-transcript-page-1.jpg', alt: isArabic ? 'السجل الأكاديمي الجامعي' : 'University transcript' }
+            ]} />
             <div><h2>{t.educationTitle}</h2><div className="education-detail">
               <p className="degree-title">{t.degree}</p>
               <p>{t.university}</p>
@@ -387,35 +441,26 @@ function App() {
               <h2>{t.fieldTitle}</h2>
               <p>{t.fieldCopy}</p>
             </div>
-            <div className="landscape-pair" aria-label={t.landscapeCaption}>
-              <figure className="landscape-frame photo-frame" data-slot="landscape-1" data-alt={t.sunsetAlt}>
-                <img
-                  src={landscapeSunset}
-                  width="488"
-                  height="409"
-                  alt={t.sunsetAlt}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </figure>
-              <figure className="landscape-frame photo-frame" data-slot="landscape-2" data-alt={t.eveningAlt}>
-                <img
-                  src={landscapeEvening}
-                  width="491"
-                  height="407"
-                  alt={t.eveningAlt}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </figure>
-            </div>
+            <AutoSlider className="field-slider" label={t.landscapeCaption} interval={4500} slides={[
+              { src: portfolioImages.sabalokaCover, alt: t.sunsetAlt },
+              { src: portfolioImages.sabaloka1, alt: t.sabalokaAlt },
+              { src: portfolioImages.sabaloka2, alt: t.sabalokaAlt },
+              { src: portfolioImages.sabaloka3, alt: t.sabalokaAlt },
+              { src: portfolioImages.sabaloka4, alt: t.eveningAlt }
+            ]} />
             <p className="landscape-caption">{t.landscapeCaption}</p>
           </div>
         </section>
 
         <section className="service-section section-rule" id="volunteering">
           <div className="container service-layout">
-            <img className="section-image volunteer-image" src={portraitRed} alt={t.redPortraitAlt} loading="lazy" />
+            <AutoSlider className="section-slider volunteer-slider" label={t.volunteeringTitle} slides={[
+              { src: portfolioImages.redCover, alt: t.redCrescentAlt },
+              { src: portfolioImages.redField, alt: t.redCrescentAlt },
+              { src: '/images/certificates/01-red-crescent-EAT.jpg', alt: 'Red Crescent EAT certificate' },
+              { src: '/images/certificates/02-red-crescent-first-aid.jpg', alt: 'Red Crescent first aid certificate' },
+              { src: '/images/certificates/09-sudan-red-crescent-map-page.jpg', alt: t.redCrescentAlt }
+            ]} />
             <div className="service-heading">
               <h2>{t.volunteeringTitle}</h2>
               <p className="service-role">{t.volunteerRole}</p>
@@ -435,15 +480,7 @@ function App() {
         <section className="certifications-section" id="certifications">
           <div className="container">
             <div className="feature-heading"><h2>{t.certificationsTitle}</h2><p>{t.certificatesNote}</p></div>
-            <div className="certificate-grid">
-              {[1,2,3,4].map((number) => <article className="certificate-card" key={number}>
-                <a href={`${import.meta.env.BASE_URL}images/certificates/certificate-placeholder-${String(number).padStart(2,'0')}.svg`} target="_blank" rel="noreferrer" aria-label={`${t.certificatePlaceholder} ${number}`}>
-                  <img src={`${import.meta.env.BASE_URL}images/certificates/certificate-placeholder-${String(number).padStart(2,'0')}.svg`} alt={t.certificatePlaceholder} loading="lazy" />
-                </a>
-                <h3>{t.certificatePlaceholder} {String(number).padStart(2,'0')}</h3>
-                <p>{t.issuerNotProvided}</p><p>{t.dateNotProvided}</p>
-              </article>)}
-            </div>
+            <AutoSlider className="certificate-slider" label={t.certificationsTitle} interval={5000} slides={certificateImages.map((slide) => ({ ...slide, alt: isArabic ? 'وثيقة أكاديمية أو شهادة تدريب' : slide.alt }))} />
           </div>
         </section>
 
@@ -478,25 +515,7 @@ function App() {
               <h2 id="gallery-title">{t.galleryTitle}</h2>
               <p>{t.galleryCaption}</p>
             </div>
-            <div className="gallery-grid">
-              {photoGallery.map((photo, index) => (
-                <figure
-                  className={`gallery-frame photo-frame ${photo.className}`}
-                  key={photo.alt}
-                  data-slot={`portrait-${index + 1}`}
-                  data-alt={t[photo.alt]}
-                >
-                  <img
-                    src={photo.src}
-                    width={photo.width}
-                    height={photo.height}
-                    alt={t[photo.alt]}
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              ))}
-            </div>
+            <AutoSlider className="gallery-slider" label={t.galleryTitle} slides={photoGallery.map((slide, index) => ({ ...slide, alt: isArabic ? ['صورة شخصية لموفق', 'صورة شخصية أخرى لموفق', 'صورة مع صديق', 'صورة من أنشطة الهلال الأحمر'][index] : slide.alt }))} interval={4300} />
           </div>
         </section>
 
