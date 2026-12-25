@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+<rect width="900" height="640" fill="#eee4d2"/><rect x="42" y="42" width="816" height="556" fill="none" stroke="#b47a54" stroke-width="3"/>
+<path d="M80 110H820" stroke="#b47a54" stroke-width="2" opacity=".6"/><circle cx="450" cy="280" r="92" fill="none" stroke="#b47a54" stroke-width="3" opacity=".55"/><path d="M450 212l20 45 50 7-36 35 9 50-43-24-43 24 9-50-36-35 50-7z" fill="#b47a54" opacity=".22"/>
+<text x="450" y="145" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#302a25">CERTIFICATE IMAGE</text>
+<text x="450" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#66584d">TEMPORARY PLACEHOLDER 03</text>
+<text x="450" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#796c61">Replace with an authentic certificate image</text>
+<path d="M300 525H600" stroke="#b47a54" stroke-width="2" opacity=".6"/>
+</svg>
